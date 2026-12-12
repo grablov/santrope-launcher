@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "channel": "winter",
-  "url": "https://github.com/grablov/santrope-launcher/releases/download/v1.0.5/Santrope-Winter-Setup.exe",
-  "sha256": "ae5a78ca1e3ec70ea285ba4d9616b8405f4d22569fe72cb7287a5d962b9ee99f",
+  "url": "https://github.com/grablov/santrope-launcher/releases/download/v1.0.6/Santrope-Winter-Setup.exe",
+  "sha256": "5527165ab23d7896c35621cf603c15ca57fccf6e65ce28f0a4303a4432d48cb2",
   "size": 21584896
 }
